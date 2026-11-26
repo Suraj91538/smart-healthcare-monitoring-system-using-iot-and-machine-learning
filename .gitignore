@@ -1,0 +1,5 @@
+venv/
+__pycache__/
+*.pyc
+healthcare.db
+health_model.joblib
